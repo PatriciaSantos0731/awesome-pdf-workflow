@@ -50,6 +50,7 @@ This repository collects practical PDF workflow tools for individuals, teams, an
 | ChatDOC       | AI-powered PDF summarization, document Q&A, and research assistance                       |
 | Humata        | Academic research analysis, document understanding, and knowledge extraction              |
 | **PDF Agile** | OCR, document editing, annotation, compression, conversion, and AI-assisted PDF workflows |
+| [PaperFlow](https://paperflow.one/) | Research PDF reading with translated views, structured summaries and Markdown notes; text-layer PDFs and account/plan limits apply. |
 
 
 ---
